@@ -23,8 +23,9 @@
 body {
   width: 100%;
   height: 100vh;
-  background-image: url("../img/background.jpg");
+  background-image: url("../img/41.jpg");
   overflow: hidden;
+  background-size: cover;
 }
 
 nav {
@@ -211,7 +212,7 @@ section {
   height: 50vh;
   border-radius: 100%;
   overflow: hidden;
-  box-shadow: 0 0 50px rgb(211, 3, 176);
+  box-shadow: 0 0 50px rgb(255, 255, 255);
 }
 
 .main-container .image img {

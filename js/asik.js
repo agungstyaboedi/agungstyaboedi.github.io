@@ -10,9 +10,10 @@ function cancel(){
 // Animasi Menulis
 
 const texts = [
-    "PELAJAR",
+    "PROGRAMMER",
     "EDITOR",
     "MEKANIK",
+    "DESAINER",
 ]
 
 let speed = 100;
